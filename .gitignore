@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+winaquascan/
+*.egg-info/
+dist/
+build/
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/secrets.toml.bak
+
+# Model files (large)
+*.pt
+*.pth
+*.onnx
+*.weights
+*.h5
+
+# Data files
+*.csv
+*.json
+*.db
+*.sqlite
+*.sqlite3
+
+# User data (sensitive)
+users.json
+sessions.json
+bmc_notifications.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Test files
+test_*.py
+*_test.py
+
+# Archive folder (if contains large files)
+archive/
+
